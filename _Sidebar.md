@@ -1,6 +1,6 @@
-* How to use
-- Overview
-- Design Nomenclature
+How to Design
++ Overview
++ Design Nomenclature
 + Design File Structure
 + Design Style Guide
 + Design Project Management 
